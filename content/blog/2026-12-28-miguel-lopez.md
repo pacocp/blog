@@ -10,7 +10,7 @@ categories = ["Researcher Interviews"]
 
 +++
 
-![Photo](https://media.licdn.com/dms/image/v2/C4D03AQGaD8vbXD0WCQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1660057655189?e=1799884800&v=beta&t=sFsI8BIdM-cLGCdhgnndE-AkhAZGL_GIycWGA9P5lD8)
+![Miguel López Pérez](/blog/images/2026-12-28-miguel-lopez-perez.jpg)
 
 Miguel López Pérez es un investigador en inteligencia artificial aplicada a la imagen médica que pronto se incorporará al Departamento de Ciencias de la Computación e Inteligencia Artificial de la Universidad de Granada, con una ayuda postdoctoral de la Junta de Andalucía con estabilización. Tras completar el máster y la tesis entre 2017 y 2022, desarrolló su etapa postdoctoral entre la Universidad de Granada y la Universitat Politècnica de València, donde contó con una ayuda Juan de la Cierva. En esos años empezó a supervisar estudiantes, tejió numerosas colaboraciones internacionales, realizó estancias en la Universidad Técnica de Dinamarca y participó en congresos como MICCAI, uno de los más importantes en análisis de imagen médica.
 
